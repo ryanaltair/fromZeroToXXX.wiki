@@ -8,13 +8,19 @@
 
 下载 UNetBootin
 
-运行
+------------
 
-选择 ubuntu 
-16.04 live
-由于目标主机为 32位 
+运行 UNetBootin
 
-选择 32位 ubuntu 系统
+选择 ubuntu  - 16.04 live
+
+> 由于目标主机为 32位 
+> 选择 32位 ubuntu 系统
+
+选择对应 U盘
+
+开始下载并烧录
 
 -----
+
 
